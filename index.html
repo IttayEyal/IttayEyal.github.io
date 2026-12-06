@@ -251,8 +251,16 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
                 Avalanche Summit II]</a>
         </p>
 
+        <p>
+            <b>Biometric Authentication Mechanisms</b>:
+            Formal modeling of authentication mechanisms with biometric credentials shows that for optimizing security, sensor manufacturers should allow integrators to tune the acceptance threshold. 
+            <br>
+            <span class="text-muted">With Dor Malka.</span>
+            <a href="https://arxiv.org/pdf/2612.05365">[tech report '26]</a>
+        </p>
+
         <p id="asyncAuth">
-            <b>Asynchronous Authentication</b>
+            <b>Asynchronous Authentication</b>:
             If the network between the user and authenticator is asynchronous, every mechanism is dominated by one
             defined with a monotonic Boolean function. A greedy algorithm can approximate optimal mechanisms based on
             scenario probability.
@@ -263,7 +271,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p id="interactiveAuth">
-            <b>Interactive Authentication</b>
+            <b>Interactive Authentication</b>:
             Interactive authentication mechanisms offer superior security compared to one-shot methods, with provable
             bounds and maximal mechanisms improving widely-used systems.
             <br>
@@ -273,7 +281,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Wallet Design</b>
+            <b>Wallet Design</b>:
             We define the faults keys suffer (loss, leak, theft), formulate cryptocurrency wallets as monotone boolean
             functions, and search for optimal wallets.
             We use exhaustive search where possible and heuristic approaches otherwise, revealing surprising behavior.
@@ -298,7 +306,18 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Resilient Alerting Protocols for Blockchains</b> 
+            <b>Time Is Money: Incentivized Causal Transaction Ordering</b>:
+            Front-running harms fairness and became a systemic issue in blockchain systems. 
+            Overcoming it requires enforcing causal order of transactions. 
+            But only the attacker observes the causal order as she tries to get a new transaction ordered before one she has already seen. 
+            We present an incentive-based solution: PRECEDE: Power-weighted Randomization for Enforcing Causal ordering through Entry DEterrence. 
+            <br>
+            <span class="text-muted">With Hongyin Chen, Xu Zheng, and Jichen Li.</span>
+            <a href="https://arxiv.org/pdf/2607.11496">[tech report '26]</a> [IEEE S&amp;P'27]
+        </p>
+
+        <p>
+            <b>Resilient Alerting Protocols for Blockchains</b>:
             Smart contracts often rely on reports from a predefined set of participants, where an attacker can bribe the reporters to prevent a report. We bound the attacker's cost given a reward budget and per-reporter collateral, and present three alrogithms trading off model assumptions and performance. 
             <br>
             <span class="text-muted">With Marwa Mouallem, Lorenz Breidenbach, and Ari Juels.</span> 
@@ -306,27 +325,27 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Prrr: Personal Random Rewards for Blockchain Reporting</b>
+            <b>Prrr: Personal Random Rewards for Blockchain Reporting</b>:
             Smart contracts often rely on reports. In a dencetralized setting, report publishers should be incentivized. We prove that no symmetric scheme solves the reporting problem, and present a novel solution that introduces synthetic asymmetry to circumvent this impossibility. 
             <br>
             <span class="text-muted">With Hongyin Chen, Yubin Ke, and Xiaotie Deng.</span> 
-            <a href="https://arxiv.org/pdf/2511.12626">[tech report '25]</a> [IEEE S&amp;P'26]
+            <a href="https://arxiv.org/pdf/2511.12626">[tech report '25]</a> <a href="https://doi.org/10.1109/SP63933.2026.00136">[IEEE S&amp;P'26]</a>
         </p>
 
         <p>
-            <b>MAD-DAG</b>
+            <b>MAD-DAG</b>:
             A blockchain with improved bounds against selfish mining compared to prior work, despite a stronger
             adversary.
             A tractable MDP analysis shows first analysis of DAG protocols and that MAD-DAG (unlike prior work) achieves
             practical latency.
             <br>
             <span class="text-muted">With Roi Bar-Zur and Aviv Tamar.</span>
-            <a href="https://arxiv.org/pdf/2511.21552">[tech report '25]</a> [IEEE S&amp;P'26]
+            <a href="https://arxiv.org/pdf/2511.21552">[tech report '25]</a> <a href="https://doi.org/10.1109/SP63933.2026.00176">[IEEE S&amp;P'26]</a>
         </p>
 
 
         <p>
-            <b>Elastic Restaking Networks: United we fall, (partially) divided we stand</b>
+            <b>Elastic Restaking Networks: United we fall, (partially) divided we stand</b>:
             Revisiting restaking mechanisms and presenting a new mechanism, Elastic Restaking Networks, that achieves
             better security, including against Byzantine services.
             <br>
@@ -338,7 +357,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
 
 
         <p>
-            <b>WeRLman: To Tackle Whale (Transactions), Go Deep (RL)</b>
+            <b>WeRLman: To Tackle Whale (Transactions), Go Deep (RL)</b>:
             Blockchain consensus is sensitive to reward variance due to fees, not only to reward value.
             Using deep reinforcement learning to explore the large state space induced due to fees.
             <br>
@@ -346,13 +365,13 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
             <a
                 href="https://medium.com/@rbrz39/werlman-to-tackle-whale-transactions-go-deep-rl-7f5de2de39d1"><b>[post]</b></a>
             <a href="https://eprint.iacr.org/2022/175.pdf">[tech report '22]</a>
-            [IEEE S&amp;P'23]
+            <a href="https://doi.org/10.1109/SP46215.2023.10179444">[IEEE S&amp;P'23]</a>
             <a href="https://youtu.be/M_qJFemp8CA">[<i class="fa fa-youtube-play" aria-hidden="true"></i> Roi @ IEEE
                 S&amp;P'23]</a>
         </p>
 
         <p>
-            <b>Mutual Assured Destruction HTLC (MAD-HTLC)</b>
+            <b>Mutual Assured Destruction HTLC (MAD-HTLC)</b>:
             A new attack threatens the common HTLC primitive that secures various smart contracts including payment
             channels.
             A novel alternative utilizes Mutual Assured Destruction (MAD-HTLC) to align participant incentives,
@@ -367,7 +386,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Blockchain Denial of Service (BDoS)</b>
+            <b>Blockchain Denial of Service (BDoS)</b>:
             First blockchain DoS by a minority attacker (actually much smaller)&nbsp;&ndash; by manipulating incentives.
             <br>
             <span class="text-muted">With Michael Mirkin, Yan Ji, Jonathan Pang, Ariah Klages-Mundt, and Ari Juels.
@@ -380,7 +399,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Random-Termination Markov Decision Process</b>
+            <b>Random-Termination Markov Decision Process</b>:
             Efficient MDP analysis of selfish mining strategies by introducing a random-termination edge, resulting in a
             linear target function. New bound for Ethereum security.
             <br>
@@ -392,7 +411,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>The Gap Game</b>
+            <b>The Gap Game</b>:
             When a blockchain's minting rate is not large enough, miners switch to intermittent mining sooner rather
             than later.
             <br>
@@ -404,7 +423,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Selfish Mining</b> The security threshold for Nakamoto's blockchain is lower than previously thought, as
+            <b>Selfish Mining</b>: The security threshold for Nakamoto's blockchain is lower than previously thought, as
             minority miners are incentivized to deviate from the protocol.
             <br>
             <span class="text-muted">With Emin Gun Sirer</span>
@@ -418,7 +437,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         <h2 id="blockchain-performance">Blockchain Performance</h2>
 
         <p id="arbigraph">
-            <b>Arbigraph: Verifiable Turing-Complete Execution Delegation</b>
+            <b>Arbigraph: Verifiable Turing-Complete Execution Delegation</b>:
             Putting an LLM (and other ML, or general computation) in an optimistic framework using a novel dual-graph
             data structure for arbitration, allowing for parallel computation and Turing completeness.
             <br>
@@ -427,18 +446,19 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>SAMM: Sharded Automatic Market Maker</b>
+            <b>SAMM: Sharded Automatic Market Maker</b>:
             Using a single AMM pool requires sequential processing, leading to a bottleneck. SAMM comprises multiple
             pools (shards), incentivizing traders and liquidity providers to balance the load.
             <br>
             <span class="text-muted">With Hongyin Chen and Amit Vaisman. </span>
             <a href="https://medium.com/@pkuyataku/samm-sharded-automated-market-maker-a5b77cd59e69"><b>[post]</b></a>
             <a href="https://arxiv.org/abs/2406.05568">[ArXiv]</a>
+            <a href="https://doi.org/10.4230/LIPIcs.AFT.2026.11">[AFT'26]</a>
         </p>
 
 
         <p>
-            <b>Aegis: Tethering a Blockchain with Primary-Chain Stake</b>
+            <b>Aegis: Tethering a Blockchain with Primary-Chain Stake</b>:
             Implement a decentralized secondary blockchain with stake on a primary chain.
             <br>
             <span class="text-muted">With Yogev Bar-On, Roi Bar-Zur, Omer Ben-Porat, Nimrod Cohen, and Matan Sitbon.
@@ -450,7 +470,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
 
 
         <p>
-            <b>Teechain</b>
+            <b>Teechain</b>:
             Payment channels and chains of channels with asynchronous blockchain access using Trusted Execution
             Environments (Intel SGX).
             <br>
@@ -463,7 +483,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Ostraka</b>
+            <b>Ostraka</b>:
             High-throughput blockchain by scaling up: securely parallelizing a Bitcoin node.
             <br>
             <span class="text-muted">With Alex Manuskin and Michael Mirkin. </span>
@@ -473,7 +493,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>Bitcoin-NG</b>
+            <b>Bitcoin-NG</b>:
             High-throughput blockchain with low first-confirmation latency by separating leader election from block
             proposal.
             <br>
@@ -493,7 +513,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p id="sprints">
-            <b>Sprints: Intermittent Blockchain PoW Mining</b>
+            <b>Sprints: Intermittent Blockchain PoW Mining</b>:
             Achieve (almost) pure-Proof-of-Work security by intermittently mining. Enforced with Proof-of-Delay (locally
             computed, think VDF) before each block's PoW.
             <br>
@@ -503,7 +523,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
 
 
         <p>
-            <b>HEB: Hybrid-Expenditure Blockchains</b>
+            <b>HEB: Hybrid-Expenditure Blockchains</b>:
             Reducing external (physical) PoW expenditure while keeping security against rational attackers.
             We achieve this while keeping the system decentralized by incentivizing miners to expend tokens on-chain.
             <br>
@@ -514,7 +534,7 @@ If you are a <u>registered student</u> be sure to <font color="red">pick a paper
         </p>
 
         <p>
-            <b>REM: Resource-Efficient Mining</b>
+            <b>REM: Resource-Efficient Mining</b>:
             Using personally-useful work for Proof of Work, enforced by a 2-level hierarchy of TEE enclaves.
             <br>
             <span class="text-muted">With Fan Zhang, Robert Escriva, Ari Juels, and Robbert van Renesse. </span>
